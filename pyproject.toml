@@ -1,0 +1,20 @@
+[project]
+name = "agent-board"
+version = "0.1.0"
+description = "A tiny autonomous multi-agent harness: an orchestrator plans and reviews, executors build, nothing commits until review passes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hemant" }]
+keywords = ["agents", "multi-agent", "orchestration", "llm", "harness"]
+dependencies = []  # core is standard-library only
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+
+[tool.setuptools]
+packages = ["agent_board"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
